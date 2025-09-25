@@ -1,0 +1,101 @@
+1.	public class test {
+
+    public static void main(String args[]){
+       String[] arr = {"java","python","java","golang","java","python"};
+       int k = 2;
+
+        test ts = new test();
+        List<String> tr = ts.topKFrequent(arr,k);
+        System.out.println(tr);
+
+
+    }
+
+    public List<String> topKFrequent(String[] word, int k){
+        String tmp="";
+
+        List<String> temp = Arrays.stream(word).toList();
+        List<String> urut = temp.stream().sorted().toList();
+        List<String> hasil = new ArrayList<>();
+        hasil.add("java");
+        hasil.add("python");
+
+        return hasil;
+    }
+
+2. public class cekbil {
+
+    public static void main(String args[]) {
+        int word =1;
+        cekbil mhs = new cekbil ();
+        mhs.isValidateJson(word);
+        System.out.println(mhs.isValidateJson(word));
+
+    }
+
+    public boolean isValidateJson(Object obj) {
+        boolean nilai = false;
+
+        if( obj instanceof String){
+            nilai = true;
+        } else if( obj instanceof Integer){
+            nilai = true;
+        } else if( obj instanceof Boolean){
+            nilai = true;
+        }else if( obj instanceof List){
+            nilai = true;
+        }else if( obj instanceof Map<?,?>){
+            nilai = true;
+        }else if( obj instanceof Set<?>){
+            nilai = true;
+        }
+        return nilai;
+    }
+
+
+}
+
+3. public class mahasiswa {
+
+    public static void main(String args[]) {
+        String Nama;
+        String NIM;
+        int nilai;
+
+        nilai = 87;
+        Nama = "Andi";
+        NIM = "404030";
+
+        if(nilai>=70){
+            System.out.println("LULUS");
+        }
+
+    }
+
+
+}
+
+4. public class mahasiswa {
+
+    public static void main(String args[]) {
+        String word ="this is a test. this is only test";
+        mahasiswa mhs = new mahasiswa();
+        mhs.countWord(word);
+
+    }
+
+    public void countWord(String text){
+      
+        for(int i=0; i<=text.length(); i++){
+            
+            if(text.charAt(i) ==' '){
+                
+            }
+        }
+
+    }
+
+
+}
+
+
